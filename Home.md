@@ -21,7 +21,7 @@ MagicCenterHub 是一个 Windows 桌面监控悬浮窗，显示 CPU、GPU、内�
 
 ## 悬浮窗与托盘
 
-![MagicCenterHub 悬浮窗，显示三色灯、CPU、GPU、内存、电池、磁盘和网络](Images/main-window.png)
+![MagicCenterHub 悬浮窗，显示三色灯、CPU、GPU、内存、电池、磁盘和网络](https://raw.githubusercontent.com/Chendaqian/MagicCenterHub/master/wiki/Images/main-window.png)
 
 | 区域 | 显示内容 |
 | --- | --- |
@@ -33,7 +33,7 @@ MagicCenterHub 是一个 Windows 桌面监控悬浮窗，显示 CPU、GPU、内�
 
 温度及 GPU 核心频率可用时，左下角显示 `LHM`。其中部分指标缺失时显示「部分缺失」，读不到的单项显示 `N/A`。系统从睡眠唤醒后，程序会在下一轮采集时重新初始化传感器。
 
-![MagicCenterHub 托盘右键菜单](Images/tray-menu.png)
+![MagicCenterHub 托盘右键菜单](https://raw.githubusercontent.com/Chendaqian/MagicCenterHub/master/wiki/Images/tray-menu.png)
 
 | 操作 | 效果 |
 | --- | --- |
@@ -48,7 +48,7 @@ MagicCenterHub 是一个 Windows 桌面监控悬浮窗，显示 CPU、GPU、内�
 
 在托盘菜单中选择「设置」。窗口左侧可以切换「通用」「窗口位置」「硬件监控」「LED 灯效」和「关于」。
 
-![通用设置，包含开机自启动和窗口置顶](Images/settings-general.png)
+![通用设置，包含开机自启动和窗口置顶](https://raw.githubusercontent.com/Chendaqian/MagicCenterHub/master/wiki/Images/settings-general.png)
 
 - **开机自启动**在当前 Windows 用户下配置登录启动项。更换程序解压目录后，可在新版里重新保存此项。
 - **窗口置顶**让监控悬浮窗保持在其他窗口上方。
@@ -64,7 +64,7 @@ MagicCenterHub 是一个 Windows 桌面监控悬浮窗，显示 CPU、GPU、内�
 
 程序启动时优先识别 Lenovo MagicBay HUD。未识别到 HUD 时，使用已保存的坐标。未提供有效坐标时，选择尺寸最接近悬浮窗的屏幕。
 
-![窗口坐标和两条示例位置预设](Images/settings-position.png)
+![窗口坐标和两条示例位置预设](https://raw.githubusercontent.com/Chendaqian/MagicCenterHub/master/wiki/Images/settings-position.png)
 
 - **窗口坐标**记录悬浮窗的位置。点击「读取当前位置」可将当前 X、Y 填入设置表单。
 - **保存当前位置**把主窗口的位置存为命名预设。可拖动列表调整顺序，点击「跳转」或「删除」管理预设。
